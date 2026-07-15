@@ -1,0 +1,59 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# PyInstaller
+# Keep this commented unless you do not want to version the spec file.
+# *.spec
+
+# Local data and private input files
+data/
+*.pdf
+
+# Local output files
+*.csv
+*.xlsx
+*.xls
+missing_rows.pdf
+missing_rows.csv
+
+# Environment/config files
+.env
+.env.*
+*.local
+
+# Test/cache/tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
